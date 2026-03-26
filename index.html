@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TASKS — Advanced Todo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="header-left">
+      <div class="app-label">// Your workspace</div>
+      <h1>TASKS</h1>
+      <div class="task-count" id="taskCount">— no tasks yet</div>
+    </div>
+    <button class="theme-btn" id="themeBtn" title="Toggle theme">☀️</button>
+  </header>
+
+  <div class="add-section">
+    <div class="input-row">
+      <input class="task-input" id="taskInput" type="text" placeholder="Add a new task and press Enter…" maxlength="200" autocomplete="off"/>
+      <button class="add-btn" id="addBtn" title="Add task">+</button>
+    </div>
+  </div>
+
+  <div class="progress-wrap">
+    <div class="progress-bar-track">
+      <div class="progress-bar-fill" id="progressFill" style="width:0%"></div>
+    </div>
+    <div class="progress-label" id="progressLabel"><span>0</span> / 0 done</div>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All <span class="filter-count" id="countAll">0</span></button>
+    <button class="filter-btn" data-filter="pending">Pending <span class="filter-count" id="countPending">0</span></button>
+    <button class="filter-btn" data-filter="completed">Done <span class="filter-count" id="countCompleted">0</span></button>
+  </div>
+
+  <div class="task-list" id="taskList"></div>
+
+  <div class="empty-state" id="emptyState">
+    <div class="empty-icon">📋</div>
+    <div class="empty-title">Nothing here</div>
+    <div class="empty-sub">// Add a task above to get started</div>
+  </div>
+
+  <div class="bottom-bar">
+    <button class="clear-btn" id="clearDoneBtn">Clear completed</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
